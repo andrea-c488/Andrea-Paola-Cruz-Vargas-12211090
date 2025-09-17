@@ -1,0 +1,49 @@
+body{
+    background-color: beige;
+}
+
+.textomediano{
+    font-size: 30px !important;
+    font-weight: lighter;
+}
+
+.azulito{
+    color: #2486CD !important;
+}
+
+.boton{
+    background-color: #2486CD !important;
+    color: white !important;
+}
+
+#hero{
+   background-image:url(../img/fondo-hero.jpeg);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    text-align: center;
+}
+
+.about-us {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+.cta{
+    background-color: #2486CD;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+}
+
+footer {
+      background-color: #f8f9fa;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+.social-icons {
+      margin: 0 8px;
+      color: #0d6efd;
+      text-decoration: none;
+    }
